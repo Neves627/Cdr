@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff4f7">
+    <title>Uma missão para a Catarina</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="paper-grain" aria-hidden="true"></div>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Uma missão para a Catarina">
+          <span class="wordmark-icon" aria-hidden="true">✳</span>
+          um convite com missão
+        </a>
+        <button class="sound-toggle" type="button" aria-pressed="false">
+          <span class="sound-icon" aria-hidden="true">♫</span>
+          <span class="sound-label">som desligado</span>
+        </button>
+      </header>
+
+      <section class="intro-screen" id="intro-screen">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> uma pequena aventura, Catarina</p>
+          <h1>Olá, Catarina<span class="title-period">.</span></h1>
+          <p class="intro-text">Tenho uma missão muito importante para ti. Prometo que é mais divertida do que corrigir testes — e acaba com uma pergunta.</p>
+          <button class="primary-button start-button" type="button">
+            Aceito a missão <span aria-hidden="true">→</span>
+          </button>
+          <p class="tiny-note">duração estimada: 1 minuto · dificuldade: adorável</p>
+        </div>
+        <div class="intro-art">
+          <div class="sun-doodle" aria-hidden="true"></div>
+          <figure class="intro-photo-card">
+            <img src="assets/cat-intro.png" alt="A gata de Catarina, deitada no sofá com uns óculos divertidos">
+            <figcaption><span>prova A</span> a verdadeira chefe da missão</figcaption>
+          </figure>
+          <span class="spark spark-one">✦</span>
+          <span class="spark spark-two">✳</span>
+        </div>
+      </section>
+
+      <section class="mission hidden" id="mission" aria-live="polite">
+        <aside class="mission-sidebar">
+          <p class="eyebrow">o teu roteiro</p>
+          <h2>Uma missão<br>em cinco passos<span class="title-period">.</span></h2>
+          <ol class="step-list">
+            <li class="step-item active" data-step-item="1"><span class="step-number">01</span><span>Introdução à Catarina</span></li>
+            <li class="step-item" data-step-item="2"><span class="step-number">02</span><span>O algoritmo casamenteiro</span></li>
+            <li class="step-item" data-step-item="3"><span class="step-number">03</span><span>A pergunta da beleza</span></li>
+            <li class="step-item" data-step-item="4"><span class="step-number">04</span><span>Mini escape room</span></li>
+            <li class="step-item" data-step-item="5"><span class="step-number">05</span><span>A pergunta importante</span></li>
+          </ol>
+          <div class="progress-track" aria-label="Progresso da missão"><span id="progress-fill"></span></div>
+          <p class="progress-label" id="progress-label">passo 1 de 5</p>
+          <p class="sidebar-foot">feito com carinho e um bocadinho de nervosismo <span aria-hidden="true">♡</span></p>
+        </aside>
+
+        <div class="mission-content">
+          <article class="step-panel" data-panel="1">
+            <p class="eyebrow">01 / apresentação oficial</p>
+            <h2>Uma breve nota<br>sobre a protagonista</h2>
+            <p class="panel-lead">Dizem que esta pessoa...</p>
+            <ul class="fact-list">
+              <li><span>✦</span> Ensina Português e Espanhol — duas línguas para dizer que sim.</li>
+              <li><span>✦</span> Gosta de livros, hobbits e aventuras bem escritas.</li>
+              <li><span>✦</span> É Hufflepuff: claramente a casa com melhor coração.</li>
+              <li><span>✦</span> Tem uma gata que, suspeitamos, manda em casa.</li>
+            </ul>
+            <div class="aside-note"><span aria-hidden="true">✎</span> Nota do narrador: a protagonista é super especial para ele.</div>
+            <button class="primary-button next-button" type="button" data-next="2">Continuar a aventura <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="step-panel hidden" data-panel="2">
+            <p class="eyebrow">02 / estudo muito científico</p>
+            <h2>O algoritmo já<br>está a fazer match?</h2>
+            <p class="panel-lead">A tua idade musical é 67. A nossa afinidade musical é 94%. O Spotify está a tentar dizer-me alguma coisa?</p>
+            <div class="story-gallery">
+              <figure class="story-card">
+                <img src="assets/music-age-67.png" alt="Story do Spotify Wrapped: idade musical 67">
+                <figcaption>o algoritmo a gozar comigo</figcaption>
+              </figure>
+              <figure class="story-card">
+                <img src="assets/music-affinity-94.png" alt="Story do Spotify Wrapped: 94% de afinidade musical">
+                <figcaption>o algoritmo a dar-nos uma dica</figcaption>
+              </figure>
+            </div>
+            <p class="quiz-question">Qual é a conclusão mais científica?</p>
+            <div class="answer-list" role="group" aria-label="Escolhe uma resposta">
+              <button class="answer-button" type="button" data-answer="correct">O Spotify está a sugerir irmos ver um filme juntos.</button>
+              <button class="answer-button" type="button" data-answer="wrong">A gata devia ficar responsável pelo próximo Wrapped.</button>
+            </div>
+            <p class="answer-feedback" id="answer-feedback" aria-live="polite"></p>
+            <button class="primary-button next-button hidden" id="quiz-next" type="button" data-next="3">Aceito a recomendação <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="step-panel hidden" data-panel="3">
+            <p class="eyebrow">03 / pergunta sem rasteira</p>
+            <h2>Quem é mais bonito?</h2>
+            <p class="panel-lead">Escolhe com cuidado. A resposta certa dá direito a uma revelação dramática.</p>
+            <div class="beauty-choices" role="group" aria-label="Quem é mais bonito?">
+              <button class="beauty-choice" type="button" data-beauty="her" aria-pressed="false">
+                <img src="assets/catarina-choice.png" alt="Catarina a fazer uma careta divertida com uma máscara facial">
+                <span>Ela <small>bonita até de máscara</small></span>
+              </button>
+              <button class="beauty-choice" type="button" data-beauty="him" aria-pressed="false">
+                <img src="assets/boy-choice.png" alt="Rapaz a fazer pose depois do treino">
+                <span>Eu <small>resposta muito imparcial</small></span>
+              </button>
+            </div>
+            <p class="beauty-feedback" id="beauty-feedback" aria-live="polite"></p>
+            <div class="handsome-reveal hidden" id="handsome-reveal" role="status">
+              <img src="assets/same-thought.jpg" alt="Imagem de reação para celebrar que pensamos no mesmo">
+              <p>Pensamos no mesmo 😌</p>
+            </div>
+            <button class="primary-button next-button hidden" id="beauty-next" type="button" data-next="4">Agora, a missão da gata <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="step-panel hidden" data-panel="4">
+            <p class="eyebrow">04 / mini escape room</p>
+            <h2>O mistério da chave<br>desaparecida.</h2>
+            <p class="panel-lead">A Tita trancou a chave do encontro num cofre e jura que não foi ela. Investiga a sala, junta as pistas e descobre o código de três algarismos.</p>
+            <div class="room-scene" role="group" aria-label="Investiga os objetos da sala">
+              <button class="room-object" type="button" data-room-clue="book" aria-pressed="false">
+                <span aria-hidden="true">📚</span>
+                <strong>Estante</strong>
+                <small>Investigar</small>
+              </button>
+              <button class="room-object" type="button" data-room-clue="cup" aria-pressed="false">
+                <span aria-hidden="true">☕</span>
+                <strong>Caneca</strong>
+                <small>Investigar</small>
+              </button>
+              <button class="room-object" type="button" data-room-clue="toy" aria-pressed="false">
+                <span aria-hidden="true">🐭</span>
+                <strong>Rato de brincar</strong>
+                <small>Investigar</small>
+              </button>
+            </div>
+            <div class="clue-board" aria-live="polite">
+              <p class="clue-board-title">Caderno de investigação</p>
+              <ul class="clue-list">
+                <li class="hidden" data-clue-result="book">A página 3 do livro está marcada. Primeira casa do código: a página.</li>
+                <li class="hidden" data-clue-result="cup">A caneca tem duas colheres de açúcar. A Tita jura que só provou a espuma. Segunda casa: conta as colheres, não os bigodes.</li>
+                <li class="hidden" data-clue-result="toy">Uma nota assinada «Tita»: “A última casa são as sete vidas que digo ter. A chave está no cofre. Miau.”</li>
+              </ul>
+              <p class="clue-progress" id="clue-progress">Ainda faltam pistas. Investiga os três objetos.</p>
+            </div>
+            <div class="safe-panel hidden" id="safe-panel">
+              <label for="escape-code">O código tem três algarismos:</label>
+              <div class="safe-entry">
+                <input id="escape-code" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" autocomplete="off" aria-describedby="escape-feedback">
+                <button class="primary-button" id="unlock-safe" type="button" disabled>Abrir cofre <span aria-hidden="true">↗</span></button>
+              </div>
+              <p class="escape-feedback" id="escape-feedback" aria-live="polite"></p>
+            </div>
+            <div class="key-reveal hidden" id="key-reveal" role="status">
+              <span aria-hidden="true">🔑</span>
+              <p><strong>Cofre aberto!</strong><br>A Tita confessa que escondeu a chave para ver se eras boa investigadora. Caso resolvido. 🐾</p>
+            </div>
+            <button class="primary-button next-button hidden" id="escape-next" type="button" data-next="5">Sair da sala <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="step-panel hidden" data-panel="5">
+            <p class="eyebrow">05 / a pergunta importante</p>
+            <h2>Catarina, queres<br>sair comigo?</h2>
+            <p class="panel-lead">Prometo boa conversa, um escape room (dos verdadeiros) e zero comida na cama.</p>
+            <div class="date-details">
+              <span class="date-icon" aria-hidden="true">♡</span>
+              <p><strong>Plano sugerido</strong><br>Ir ao cinema dia 16 de dezembro ver doomsday.</p>
+            </div>
+            <div class="invitation-actions" id="invitation-actions">
+              <button class="primary-button yes-button" id="yes-button" type="button">Sim, bora! <span aria-hidden="true">♡</span></button>
+              <button class="no-button" id="no-button" type="button">Não</button>
+            </div>
+            <p class="answer-feedback final-feedback" id="final-feedback" aria-live="polite">Sem pressão — a resposta honesta é sempre a certa. ♡</p>
+            <div class="celebration hidden" id="celebration" role="status">
+              <span class="celebration-heart" aria-hidden="true">♥</span>
+              <p><strong>Missão aceite!</strong><br>Prometo combinar contigo. Até já, Catarina ✨</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="page-footer"><span>feito à mão, sem spoilers</span><span aria-hidden="true">✳</span><span>uma história em aberto</span></footer>
+    </main>
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
