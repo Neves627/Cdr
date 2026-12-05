@@ -81,6 +81,33 @@ document.querySelectorAll(".beauty-choice").forEach((button) => {
   });
 });
 
+const favoriteQuestion = document.querySelector("#favorite-question");
+const escapeRoomContent = document.querySelector("#escape-room-content");
+const favoriteFeedback = document.querySelector("#favorite-feedback");
+
+document.querySelectorAll(".favorite-image-choice").forEach((button) => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".favorite-image-choice").forEach((choice) => {
+      choice.classList.remove("selected-wrong");
+      choice.setAttribute("aria-pressed", "false");
+    });
+    button.classList.add("selected-wrong");
+    button.setAttribute("aria-pressed", "true");
+    favoriteFeedback.textContent = button.dataset.feedback;
+    playTone(270);
+  });
+});
+
+document.querySelector("#all-favorites-choice").addEventListener("click", () => {
+  favoriteQuestion.classList.add("hidden");
+  escapeRoomContent.classList.remove("hidden");
+  escapeRoomContent.scrollIntoView({
+    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    block: "start",
+  });
+  playTone(820);
+});
+
 const foundRoomClues = new Set();
 const safePanel = document.querySelector("#safe-panel");
 const codeInput = document.querySelector("#escape-code");
